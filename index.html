@@ -8,7 +8,7 @@
     />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
-    <script type="module" crossorigin src="./assets/index-DNTJVnWq.js"></script>
+    <script type="module" crossorigin src="./assets/index-BnDu0Rb0.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-E1mvJyBr.css">
   </head>
   <body class="page">
@@ -56,6 +56,9 @@
                 placeholder="Имя"
                 minlength="2"
                 maxlength="40"
+                pattern="[A-Za-zА-Яа-яЁё \-]+"
+                data-error-message="Разрешены только латинские и кириллические буквы, пробелы и дефисы."
+                aria-describedby="user-name-error"
                 required
               />
               <span id="user-name-error" class="popup__error"></span>
@@ -69,6 +72,7 @@
                 placeholder="Занятие"
                 minlength="2"
                 maxlength="200"
+                aria-describedby="user-description-error"
                 required
               />
               <span id="user-description-error" class="popup__error"></span>
@@ -98,6 +102,9 @@
                 placeholder="Название"
                 minlength="2"
                 maxlength="30"
+                pattern="[A-Za-zА-Яа-яЁё \-]+"
+                data-error-message="Разрешены только латинские и кириллические буквы, пробелы и дефисы."
+                aria-describedby="place-name-error"
                 required
               />
               <span id="place-name-error" class="popup__error"></span>
@@ -109,6 +116,7 @@
                 id="place-link"
                 class="popup__input popup__input_type_url"
                 placeholder="Ссылка на картинку"
+                aria-describedby="place-link-error"
                 required
               />
               <span id="place-link-error" class="popup__error"></span>
@@ -154,6 +162,7 @@
                 id="user-avatar"
                 class="popup__input popup__input_type_avatar"
                 placeholder="Ссылка на изображение"
+                aria-describedby="user-avatar-error"
                 required
               />
               <span id="user-avatar-error" class="popup__error"></span>
@@ -185,7 +194,6 @@
       <li class="places__item card">
         <img class="card__image" src="" alt="" />
         <div class="card__control">
-          <!--<button type="button" class="card__control-button card__control-button_type_info"></button>-->
           <button type="button" class="card__control-button card__control-button_type_delete"></button>
         </div>
         <div class="card__description">
